@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Builder</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; max-width: 600px; margin: auto; }
+        form { display: flex; flex-direction: column; gap: 15px; }
+        input, textarea, button { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { background-color: #007BFF; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Create Your Portfolio</h1>
+    <form action="/generate" method="POST">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="bio">Short Bio:</label>
+        <textarea id="bio" name="bio" rows="4" required></textarea>
+
+        <label for="projectTitle">First Project Title:</label>
+        <input type="text" id="projectTitle" name="projectTitle">
+        
+        <label for="projectDescription">Project Description:</label>
+        <textarea id="projectDescription" name="projectDescription" rows="3"></textarea>
+
+        <button type="submit">Generate Portfolio</button>
+    </form>
+</body>
+</html>
